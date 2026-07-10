@@ -20,11 +20,11 @@ body{
     width: 86%;
     max-width: 1320px;
     align-items: center;
-    padding: 15px 0px; 
+    padding: 20px 0px; 
 }
 
 .logo img{
-    height: 30px;
+    height: 45px;
 }
 
 
@@ -33,7 +33,7 @@ body{
     list-style: none;
     display: flex;
     gap: 22px;
-    font-size: 12px;
+    font-size: 15px;
 }
 .navlinks li a{
     display: flex;
@@ -48,7 +48,7 @@ li{
 }
 
 .nav-register{
-    padding: 8px 38px;
+    padding: 12px 38px;
     border: none;
     background-color: rgb(67, 67, 240);
     color: aliceblue;
