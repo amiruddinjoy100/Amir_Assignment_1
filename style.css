@@ -62,7 +62,6 @@ li{
         linear-gradient(rgba(223, 215, 215, 0),rgba(0,0,0,0), rgba(0,0,0,0.4)),
         url("./assets/banner.jpg");
 
-   
     height: 480px;
     background-size: cover;
     background-repeat: no-repeat;
@@ -80,14 +79,14 @@ li{
 
 .b-h {
     text-align: center;
-    font-size: 48px;
+    font-size: 55px;
 }
 .bp1, .bp2, .bp3{
     text-align: center;
-    font-size: 14px;
+    font-size: 15px;
 }
 .b-one{
-    padding-top: 75px;
+    padding-top: 70px;
 }
 .b-three{
     display: block;
@@ -108,3 +107,89 @@ li{
 } 
 /* banner ends here */
 
+.mts{
+    text-align: center;
+    /* margin-top: 70px; */
+     margin-bottom: 20px;
+    font-size: 35px;
+}
+
+
+.card{
+    
+    padding-top: 70px;
+    padding-bottom: 70px;
+    padding-left: 30px;
+    padding-right: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.card-extra{
+    width: 100%;
+}
+
+.card12parent{
+    /* width: 86%; */
+    display: flex;
+    justify-content: center;
+}
+
+.card1-img img{
+    width: 100%;
+    /* height: 100px; */
+}
+
+/*1 ends  */
+
+
+
+.card2-img img{
+    width: 100%;
+    /* height: 100px; */
+}
+
+.card34parent{
+    /* width: 86%; */
+    display: flex;
+    justify-content: center;
+}
+
+.card3-img img{
+    width: 100%;
+    /* height: 100px; */
+}
+
+.card4-img img{
+    width: 100%;
+    /* height: 100px; */
+}
+.card4-para p, .card1-para p, 
+.card2-para p, .card3-para p{
+    margin: 0;
+    padding: 0;
+    line-height: 20px;
+    padding-left: 15px;
+    padding-top: 8px;
+    /* padding-bottom: 5px; */
+
+}
+.card4, .card1, .card2 , .card3 {
+    margin: 15px;
+}
+img{
+    border-top-right-radius: 5px;
+    border-top-left-radius: 10px;
+}
+
+.card1,
+.card2,
+.card3,
+.card4{
+    width: 43%;
+    border: 0.1px solid rgb(231, 229, 229);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px;
+}
+/* speaker section ends here */
