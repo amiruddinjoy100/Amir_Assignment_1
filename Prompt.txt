@@ -1,0 +1,17 @@
+Design a premium "Hackathon Arena" section for DevConf 2026.
+
+The section should advertise a 24-hour coding competition taking place during the conference.
+
+Include:
+
+- Large heading
+- Countdown-style boxes (24 Hours, 500 Developers, 80 Teams, $50K Prize Pool)
+- Timeline of the event
+- Registration button
+- Modern cards
+- Gradient accent
+- CSS hover effects
+- Responsive layout
+- HTML and CSS only
+
+The design should match Apple's clean aesthetic mixed with modern SaaS websites.

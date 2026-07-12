@@ -263,3 +263,271 @@ button{
     border: 1px solid rgb(60, 97, 218);
     color:  rgb(60, 97, 218);
 }
+
+/* sys ends here */
+
+/* ===========================
+   HACKATHON ARENA
+=========================== */
+
+.hackathon-section {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #ffffff, #f8faff);
+}
+
+.hackathon-container {
+    width: 86%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hackathon-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e8f0ff;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 18px;
+    letter-spacing: .5px;
+}
+
+.hackathon-header h2 {
+    font-size: 48px;
+    color: #0f172a;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.hackathon-header p {
+    max-width: 720px;
+    margin: auto;
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* ===========================
+   STATS
+=========================== */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 18px;
+    padding: 35px 20px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+    transition: .35s;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(37,99,235,.18);
+}
+
+.stat-card h3 {
+    font-size: 42px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: #475569;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.hackathon-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 35px;
+}
+
+/* Timeline */
+
+.timeline-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,.05);
+}
+
+.timeline-card h3 {
+    color: #0f172a;
+    margin-bottom: 35px;
+    font-size: 30px;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+    padding-bottom: 30px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.circle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #2563eb;
+    margin-top: 6px;
+    position: relative;
+}
+
+.timeline-item:not(:last-child) .circle::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 18px;
+    width: 2px;
+    height: 60px;
+    background: #cbd5e1;
+    transform: translateX(-50%);
+}
+
+.timeline-item h4 {
+    color: #2563eb;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.timeline-item p {
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* ===========================
+   REWARD CARD
+=========================== */
+
+.reward-card {
+    background: linear-gradient(135deg,#0f172a,#1e3a8a);
+    color: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 15px 40px rgba(37,99,235,.25);
+}
+
+.reward-card h3 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.reward-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 35px;
+}
+
+.reward-card li {
+    margin-bottom: 16px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Button */
+
+.register-btn {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    background: white;
+    color: #2563eb;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.register-btn:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 992px) {
+
+    .stats {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .hackathon-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .hackathon-header h2 {
+        font-size: 36px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-card,
+    .reward-card {
+        padding: 30px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hackathon-section {
+        padding: 70px 0;
+    }
+
+    .hackathon-header h2 {
+        font-size: 30px;
+    }
+
+    .hackathon-header p {
+        font-size: 15px;
+    }
+
+    .stat-card h3 {
+        font-size: 34px;
+    }
+
+    .timeline-card h3,
+    .reward-card h3 {
+        font-size: 24px;
+    }
+
+}
+
+/* aisec ends*/
+
