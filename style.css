@@ -193,3 +193,73 @@ img{
     margin: 10px;
 }
 /* speaker section ends here */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.main-sys{
+    padding: 40px;
+}
+.sys{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.sys-card-1 , .sys-card-2 , .sys-card-3{
+    margin: 0;
+    padding: 0;
+    /* height: 100px; */
+     /* width: 100px;  */
+    /* background-color: rgb(82, 89, 137); */
+    border: 0.1px solid rgb(211, 211, 211);
+    border-radius: 5px;
+    margin: 0px 17px;
+}
+.card1-upper ,  .card2-upper, .card3-upper{
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgb(184, 184, 184);
+}
+
+.card1-middle , .card2-middle, .card3-middle{
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+.card1-middle li , .card2-middle li, .card3-middle li{
+    line-height: 24px;
+}
+
+button{
+    display: block;
+    margin: 0 auto;
+    padding: 8px;
+   width: 100%;
+}
+
+.card-1-parent , .card-2-parent, .card-3-parent{
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+}
+.sys-extra{
+    margin-bottom: 30px;
+}
+.card-2-parent{
+    background-color: rgb(29, 36, 87);
+    border-radius: 5px;
+    color: rgb(198, 206, 213);
+}
+.card-2-parent button{
+    background-color: rgb(60, 97, 218);
+    border: none;
+    border-radius: 3px;
+    color: white;
+}
+.card-1-parent button{
+    border: none;
+    border-radius: 3px;
+    border: 1px solid rgb(60, 97, 218);
+    color:  rgb(60, 97, 218);
+}
