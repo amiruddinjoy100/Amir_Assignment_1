@@ -194,10 +194,6 @@ img{
 }
 /* speaker section ends here */
 
-*{
-    margin: 0;
-    padding: 0;
-}
 .main-sys{
     padding: 40px;
 }
@@ -207,8 +203,7 @@ img{
     justify-content: center;
 }
 .sys-card-1 , .sys-card-2 , .sys-card-3{
-    margin: 0;
-    padding: 0;
+    
     /* height: 100px; */
      /* width: 100px;  */
     /* background-color: rgb(82, 89, 137); */
@@ -228,6 +223,12 @@ img{
 }
 .card1-middle li , .card2-middle li, .card3-middle li{
     line-height: 24px;
+    /* color: blue; */
+}
+.card1-middle li,
+.card2-middle li,
+.card3-middle li{
+    list-style: disc;
 }
 
 button{
